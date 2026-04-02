@@ -1,0 +1,90 @@
+*{
+    box-sizing: border-box;
+    justify-content: center;
+    width: 500px;
+    
+    
+}
+html{
+    background-color:rgb(15, 201, 145);
+    height: 30vh; 
+    gap: 10px;
+    font-family: Arial strong;
+}
+.top-form{
+    padding: 10px 10px;
+    font-size: 25px;
+}
+
+header{
+    color: aliceblue;
+}
+.form-card {
+    font-size: 20px;
+    padding:0px 40px;
+    align-content: center;
+
+}
+
+main{
+    background-color: rgb(256, 256, 256);
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1);}
+
+    
+
+.form-container{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    margin: 16px;
+    justify-content: flex-end;
+    height: 28px;
+    
+
+}
+.contact-form{
+    display: flex;
+    flex-direction: column;
+}
+input, textarea {
+    flex: 1;
+    padding: 3px 6px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.18s ease;
+    background-color: #fafafa;
+    outline: 0;
+
+}
+
+input:focus,
+textarea:focus {
+outline: none;
+border-color: #0d9488;
+box-shadow: 0 0 0 3px;
+background: white;
+}
+textarea{
+    min-height: 100px;
+    resize: vertical;
+}
+button{
+    display: block;
+    width: 50%;
+    padding: 1rem;
+    margin-top: 1.2rem;
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin: 2%;
+    border: none;
+    border: #0d9488;
+    border-radius: 8px;
+}
+footer{
+    padding: 2dvb;
+    font-size: x-small;
+    font-weight: 300;
+    color: antiquewhite;
+
+}
